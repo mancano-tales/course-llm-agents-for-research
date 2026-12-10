@@ -17,6 +17,7 @@ project:
 lang: pt
 
 website:
+  favicon: favicon.svg
   title: "Agentes de IA para Pesquisa"
   site-url: https://mancano-tales.github.io/course-llm-agents-for-research/
   repo-url: https://github.com/mancano-tales/course-llm-agents-for-research
